@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Node.js
+node_modules/
+
+# Build outputs
+dist/
+build/
+.next/
+
+# Logs
+*.log
